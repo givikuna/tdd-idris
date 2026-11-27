@@ -1,0 +1,5 @@
+.direnv
+.devenv
+
+# applies to all build
+build
