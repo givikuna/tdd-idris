@@ -3,3 +3,7 @@
 
 # applies to all build
 build
+
+# ibc
+*.ibc
+Main
