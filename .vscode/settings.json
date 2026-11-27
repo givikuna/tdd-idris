@@ -1,3 +1,29 @@
 {
-  "cSpell.words": ["devenv", "direnv", "idris", "xfalse", "xtrue"]
+  "cSpell.words": [
+    "aigest",
+    "devenv",
+    "direnv",
+    "idris",
+    "idrishighlighter",
+    "strs",
+    "xfalse",
+    "xtrue"
+  ],
+  "idris.executablePath": "/nix/store/kafa45nl6jqsc9a4h3f845286kx5hghi-idris2-wrapped-0.8.0/bin/idris2",
+  "idris2-lsp.trace.server": "verbose",
+  "idris2-lsp.briefCompletions": true,
+  "idris2-lsp.fullNamespace": true,
+  "idris2-lsp.path": "/nix/store/80l4iymln997xlkh1c24cds39qv0y38f-idris2-lsp-2025-09-10/bin/idris2-lsp",
+  "idris2-lsp.logFile": "stderr",
+  "idris2-lsp.loglevel": "warning",
+  "idris2-lsp.longActionTimeout": 5000,
+  "idris2-lsp.maxCodeActionResults": 5,
+  "idris.hoverMode": "fallback",
+  "idris.warnPartial": true,
+  "idris2-lsp.showImplicits": true,
+  "idris2-lsp.showMachineNames": true,
+  "idris2.languageServer.path": "/nix/store/80l4iymln997xlkh1c24cds39qv0y38f-idris2-lsp-2025-09-10/bin/idris2-lsp",
+  "idris2.languageServer.saveOnQuickFix": true,
+  "idris2.serverRestartService.interval": 10,
+  "idris2.serverRestartService.toggle": true
 }

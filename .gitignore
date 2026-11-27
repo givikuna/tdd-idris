@@ -7,3 +7,6 @@ build
 # ibc
 *.ibc
 Main
+
+# help tools
+aigest-output.xml
